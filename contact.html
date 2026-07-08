@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delaj Company | Contact</title>
+    <meta name="description" content="Contact Delaj Company for UI/UX, graphics, project writing, website development, and business consulting services." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">Delaj Company</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-inner contact-grid">
+          <div>
+            <p class="eyebrow">Contact us</p>
+            <h1>Let’s build something great together.</h1>
+            <p class="lead">Reach out for design, development, consulting, or business support. We are ready to help bring your next idea to life and make your brand look stronger online and offline.</p>
+            <div class="cta-group">
+              <a class="btn btn-primary" href="tel:08067972263">Call Now</a>
+              <a class="btn btn-secondary" href="https://www.instagram.com/delajcomp" target="_blank" rel="noreferrer">Follow @Delajcomp</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <h3>Get in touch</h3>
+            <p><strong>Phone:</strong> <a href="tel:08067972263">08067972263</a></p>
+            <p><strong>Social:</strong> <a href="https://www.instagram.com/delajcomp" target="_blank" rel="noreferrer">@Delajcomp</a></p>
+            <p><strong>Services:</strong> UI/UX design, graphics design, project writing, website development, consulting</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <p class="eyebrow">Contact form</p>
+          <h2>Share your idea and we will help you turn it into a polished solution.</h2>
+          <div class="form-card" style="margin-top: 2rem;">
+            <form class="form-grid" method="POST" action="https://formspree.io/f/meoglanw">
+              <input class="input" type="text" name="name" placeholder="Your full name" required />
+              <input class="input" type="email" name="email" placeholder="Your email address" required />
+              <input class="input" type="text" name="project" placeholder="Business or project name" />
+              <input class="input" type="text" name="phone" placeholder="Phone number" />
+              <select class="input" name="service" aria-label="Service needed">
+                <option value="">Select a service</option>
+                <option>UI/UX Designs</option>
+                <option>Graphics Designs</option>
+                <option>Project Writing</option>
+                <option>Website Development</option>
+                <option>Business Consulting</option>
+              </select>
+              <textarea class="textarea" name="message" placeholder="Tell us about your project, goals, and what you need help with"></textarea>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <p class="eyebrow">Why choose us</p>
+          <h2>Professional service, clear communication, and polished creative delivery.</h2>
+          <div class="portfolio-grid" style="margin-top: 2rem;">
+            <article class="portfolio-card">
+              <h3>Fast communication</h3>
+              <p>We respond clearly and keep you informed throughout the process so your project stays on track.</p>
+            </article>
+            <article class="portfolio-card">
+              <h3>Custom solutions</h3>
+              <p>Each service is tailored to your business goals, audience, and preferred style.</p>
+            </article>
+            <article class="portfolio-card">
+              <h3>Professional results</h3>
+              <p>We focus on producing work that looks refined, feels credible, and supports your growth.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Delaj Company. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
